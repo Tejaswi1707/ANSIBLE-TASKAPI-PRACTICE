@@ -2,10 +2,10 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import { useNavigate, useParams } from "react-router-dom";
 import './style.css'
-import config from './config.js';
 
 
-const baseUrl = `${config.url}`;
+
+const baseUrl = `${import.meta.env.VITE_API_URL}`;
 // const API_URL = `${BASE_URL}/productapi`;
 
 function EditProduct() {

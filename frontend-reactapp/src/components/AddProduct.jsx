@@ -2,9 +2,9 @@ import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import './style.css'
-import config from './config.js';
 
-const baseUrl = `${config.url}`;
+
+const baseUrl = `${import.meta.env.VITE_API_URL}`;
 
 function AddProduct() {
   const [product, setProduct] = useState({ name: "", description: "", price: "" });
