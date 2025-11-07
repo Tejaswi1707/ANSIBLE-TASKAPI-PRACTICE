@@ -5,7 +5,7 @@ import './style.css'
 
 
 
-const baseUrl = `${import.meta.env.VITE_API_URL}`;
+const baseUrl = `${import.meta.env.VITE_API_URL}/productapi`;
 // const API_URL = `${BASE_URL}/productapi`;
 
 function EditProduct() {
